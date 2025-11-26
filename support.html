@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI Master - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .section p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            background: #f8f9ff;
+            border-left: 4px solid #667eea;
+            border-radius: 8px;
+            font-size: 1.1em;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .features li:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .features li::before {
+            content: "✔️";
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-section h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .contact-section p {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .email-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .email-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .header p {
+                font-size: 1em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .section h2 {
+                font-size: 1.5em;
+            }
+
+            .features li {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>MBTI Master</h1>
+            <p>Your All-in-One Personality Discovery Tool</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>About the App</h2>
+                <p>MBTI Master is your all-in-one personality discovery tool, designed to help you understand yourself and others through the Myers-Briggs Type Indicator framework. Whether you're looking to improve communication, build better relationships, or make smarter career decisions, MBTI Master provides practical insights tailored to your unique personality type.</p>
+                <p>Choose between a quick 40-question test or an in-depth 88-question assessment to discover your type with accuracy and clarity. Dive into detailed personality reports, compatibility analysis, career recommendations, and growth tips — all presented in a clean, modern, and user-friendly interface.</p>
+            </div>
+
+            <div class="section">
+                <h2>Features</h2>
+                <ul class="features">
+                    <li>Two test modes: Quick 40-question & Advanced 88-question</li>
+                    <li>Accurate MBTI personality analysis</li>
+                    <li>Detailed reports for all 16 personality types</li>
+                    <li>Relationship & compatibility insights</li>
+                    <li>Career suggestions tailored to your type</li>
+                    <li>Save, compare, and review past results</li>
+                    <li>Minimalist and intuitive interface</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Start Your Journey</h2>
+                <p>Whether you're new to MBTI or a long-time enthusiast, MBTI Master makes personality exploration simple, fun, and meaningful.</p>
+                <p style="font-weight: 600; color: #667eea; margin-top: 20px;">Start your journey of self-discovery today.</p>
+            </div>
+
+            <div class="contact-section">
+                <h3>Need Help?</h3>
+                <p>If you have any questions, suggestions, or feedback, we're here to help!</p>
+                <a href="mailto:jakeboo2025@126.com" class="email-link">Contact Support</a>
+                <p style="margin-top: 15px; font-size: 1em; color: #666;">jakeboo2025@126.com</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 MBTI Master. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
